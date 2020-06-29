@@ -7,6 +7,8 @@
 3. 伪对称： <img src="https://latex.codecogs.com/gif.latex?sigmoid(x)+sigmoid(-x)=1 " />
 4. 导数： <img src="https://latex.codecogs.com/gif.latex? sigmoid^{'}(x)=sigmoid(x)(1-sigmoid(x))" />
 
+![各种S函数](https://zh.wikipedia.org/wiki/File:Gjl-t(x).svg)
+
 【总结】sigmoid函数优点：
 * 实现简单，导数易计算；
 * 值域在0和1之间，可以用作输出层，表示概率；
