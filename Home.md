@@ -1,13 +1,17 @@
 # 人工智能中常见的数学知识
 
 ## S函数
-* sigmoid函数
+* sigmoid函数(logistic function, 逻辑函数)
 1. 定义： <img src="https://latex.codecogs.com/gif.latex?sigmoid(x)=\frac{1}{1+e^{-x}} " />
 2. 通分： <img src="https://latex.codecogs.com/gif.latex?sigmoid(x)=\frac{e^x}{1+e^{x}} " />
 3. 伪对称： <img src="https://latex.codecogs.com/gif.latex?sigmoid(x)+sigmoid(-x)=1 " />
 4. 导数： <img src="https://latex.codecogs.com/gif.latex? sigmoid^{'}(x)=sigmoid(x)(1-sigmoid(x))" />
 
-![各种S函数](https://upload.wikimedia.org/wikipedia/commons/6/6f/Gjl-t%28x%29.svg)
+标准sigmoid函数：
+![标准逻辑函数](https://upload.wikimedia.org/wikipedia/commons/8/88/Logistic-curve.svg)
+
+其他S函数：
+![其他S函数](https://upload.wikimedia.org/wikipedia/commons/6/6f/Gjl-t%28x%29.svg)
 
 【总结】sigmoid函数优点：
 * 实现简单，导数易计算；
