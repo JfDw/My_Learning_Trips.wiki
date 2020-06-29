@@ -10,15 +10,22 @@
 标准sigmoid函数：
 ![标准逻辑函数](https://upload.wikimedia.org/wikipedia/commons/8/88/Logistic-curve.svg)
 
+* tanh函数
+1. 定义：<img src="https://latex.codecogs.com/gif.latex?tanh(x)=\frac{e^x-e^{-x}}{e^x+e^{-x}} " />
+
 其他S函数：
 ![其他S函数](https://upload.wikimedia.org/wikipedia/commons/6/6f/Gjl-t%28x%29.svg)
 
+
 【总结】sigmoid函数优点：
 * 实现简单，导数易计算；
-* 值域在0和1之间，可以用作输出层，表示概率；
-* 最大熵模型，受噪声数据影响较小。 
+* 值域在0和1之间，可以用作输出层，表示概率，具备部分可解释性。
 
-但是，缺点在于梯度饱和现象：在sigmoid函数曲线的两端，梯度接近于0，从而在层级神经网络结构中，导致训练缓慢，以及梯度消失现象。
+
+但是，缺点在于:
+* 梯度饱和现象：在sigmoid函数曲线的两端，梯度接近于0，从而在层级神经网络结构中，导致训练缓慢，以及梯度消失现象。
+* Zigzag现象（Z字形）：sigmoid函数只有正数输出，不是zero-centered的：如果输入x是正数，则sigmoid的输出在0.5和1之间，其梯度在0和0.5之间；反之，如果输入x是负数，则梯度为负的（why？）， 这就可能导致Zigzag现象。
+* 在分类任务中，sigmoid函数正逐渐被tanh函数取代作为标准的激活函数
 
 ## 熵
 熵是随机变量不确定性的度量：不确定性越大，熵值越大；若随机变量退化成定值，熵值为0；均匀分布是“最不确定”的分布。 
